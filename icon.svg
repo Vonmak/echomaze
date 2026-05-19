@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#0d0d14"/>
+  <!-- Maze paths - neon cyan -->
+  <rect x="16" y="16" width="8" height="96" fill="#00ffe0" opacity="0.9"/>
+  <rect x="16" y="16" width="96" height="8" fill="#00ffe0" opacity="0.9"/>
+  <rect x="104" y="16" width="8" height="96" fill="#00ffe0" opacity="0.9"/>
+  <rect x="16" y="104" width="96" height="8" fill="#00ffe0" opacity="0.9"/>
+  <!-- Inner maze walls -->
+  <rect x="32" y="32" width="8" height="40" fill="#00ffe0" opacity="0.7"/>
+  <rect x="32" y="32" width="40" height="8" fill="#00ffe0" opacity="0.7"/>
+  <rect x="64" y="48" width="8" height="40" fill="#00ffe0" opacity="0.7"/>
+  <rect x="48" y="80" width="40" height="8" fill="#00ffe0" opacity="0.7"/>
+  <!-- Player dot - bright white -->
+  <circle cx="24" cy="24" r="5" fill="#ffffff"/>
+  <!-- Exit - glowing purple -->
+  <circle cx="104" cy="104" r="6" fill="#b000ff"/>
+  <circle cx="104" cy="104" r="3" fill="#ffffff"/>
+  <!-- Glow effect -->
+  <circle cx="64" cy="64" r="30" fill="none" stroke="#00ffe0" stroke-width="1" opacity="0.2"/>
+</svg>

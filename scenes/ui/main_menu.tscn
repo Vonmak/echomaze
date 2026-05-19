@@ -1,0 +1,76 @@
+[gd_scene load_steps=2 format=3 uid="uid://echomaze_menu"]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.05, 0.08, 1.0)
+
+[node name="TitleLabel" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.15
+anchor_bottom = 0.25
+text = "ECHOMAZE"
+theme_override_font_sizes/font_size = 96
+horizontal_alignment = 1
+
+[node name="TaglineLabel" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.28
+anchor_bottom = 0.33
+text = "The maze watches every move you make."
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+modulate = Color(0.0, 1.0, 0.88, 0.8)
+
+[node name="VBox" type="VBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.25
+anchor_right = 0.75
+anchor_top = 0.42
+anchor_bottom = 0.80
+theme_override_constants/separation = 20
+
+[node name="SeedInput" type="LineEdit" parent="VBox"]
+placeholder_text = "Enter seed (optional)"
+theme_override_font_sizes/font_size = 28
+
+[node name="PlayButton" type="Button" parent="VBox"]
+text = "PLAY"
+theme_override_font_sizes/font_size = 40
+
+[node name="HighScoreLabel" type="Label" parent="VBox"]
+text = "BEST  000000"
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+
+[node name="ResetDataButton" type="Button" parent="VBox"]
+text = "RESET PROGRESS"
+theme_override_font_sizes/font_size = 22
+
+[node name="QuitButton" type="Button" parent="VBox"]
+text = "QUIT"
+theme_override_font_sizes/font_size = 28
+
+[node name="VersionLabel" type="Label" parent="."]
+anchors_preset = 4
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -120
+offset_top = -36
+text = "v0.1.0"
+theme_override_font_sizes/font_size = 20
+modulate = Color(1, 1, 1, 0.4)

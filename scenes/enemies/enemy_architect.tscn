@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://echomaze_architect"]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_architect.gd" id="1_architect"]
+
+[node name="EnemyArchitect" type="CharacterBody2D"]
+script = ExtResource("1_architect")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+scale = Vector2(0.45, 0.45)
+modulate = Color(0.6, 0.2, 0.9, 0.85)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]

@@ -1,0 +1,55 @@
+# Godot 4 specific ignores
+.godot/
+.import/
+
+# Godot-specific files to ignore
+*.translation
+
+# Mono/C# specific (if project uses C# in future)
+.mono/
+data_*/
+mono_crash.*.json
+
+# System/tool-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# IDE - JetBrains (detected .idea/ folder)
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# IDE - VSCode
+.vscode/
+*.code-workspace
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Build artifacts
+builds/
+export/
+*.exe
+*.pck
+*.dmg
+*.zip
+*.apk
+*.app
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+.~lock.*
